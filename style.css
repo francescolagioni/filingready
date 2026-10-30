@@ -1,0 +1,182 @@
+/* FilingReady support site: purple and white, like the app icon.
+   No external fonts, scripts or images. */
+
+:root {
+    --purple: #6a3fa6;
+    --purple-deep: #4b2a7b;
+    --purple-soft: #f3eefb;
+    --purple-line: #ddd0f2;
+    --ink: #1f1a29;
+    --muted: #5d566b;
+    --paper: #ffffff;
+    --radius: 14px;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --purple: #b596f0;
+        --purple-deep: #d6c5fa;
+        --purple-soft: #231b33;
+        --purple-line: #3a2d55;
+        --ink: #f1edf8;
+        --muted: #b3aac4;
+        --paper: #15111d;
+    }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+a { color: var(--purple); text-underline-offset: 3px; }
+a:hover { color: var(--purple-deep); }
+
+.band {
+    background: var(--purple);
+    color: #fff;
+}
+@media (prefers-color-scheme: dark) {
+    .band { background: #3b2463; }
+}
+
+.wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: -0.01em;
+}
+.brand:hover { color: #fff; }
+
+/* The mark: a white page with a check, drawn in CSS. */
+.mark {
+    width: 28px;
+    height: 34px;
+    border-radius: 4px 9px 4px 4px;
+    background: #fff;
+    position: relative;
+    flex: none;
+}
+.mark::after {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 9px;
+    width: 8px;
+    height: 13px;
+    border: solid var(--purple);
+    border-width: 0 3px 3px 0;
+    transform: rotate(45deg);
+}
+@media (prefers-color-scheme: dark) {
+    .mark::after { border-color: #3b2463; }
+}
+
+nav { display: flex; gap: 18px; }
+nav a { color: #fff; text-decoration: none; opacity: 0.85; font-size: 16px; }
+nav a:hover, nav a[aria-current="page"] { color: #fff; opacity: 1; text-decoration: underline; }
+
+.hero { padding: 40px 0 52px; }
+.hero h1 {
+    margin: 0 0 14px;
+    font-size: clamp(30px, 6vw, 44px);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+}
+.hero p { margin: 0; font-size: 19px; max-width: 34em; opacity: 0.92; }
+
+main { padding: 40px 0 56px; }
+
+h1 { line-height: 1.2; letter-spacing: -0.015em; }
+h2 {
+    margin: 40px 0 10px;
+    font-size: 22px;
+    color: var(--purple-deep);
+    letter-spacing: -0.01em;
+}
+@media (prefers-color-scheme: dark) { h2 { color: var(--purple); } }
+h3 { margin: 26px 0 6px; font-size: 18px; }
+
+p, li { color: var(--ink); }
+.muted { color: var(--muted); }
+
+ul { padding-left: 22px; }
+li { margin: 6px 0; }
+
+.panel {
+    background: var(--purple-soft);
+    border: 1px solid var(--purple-line);
+    border-radius: var(--radius);
+    padding: 18px 22px;
+    margin: 24px 0;
+}
+.panel p:first-child { margin-top: 0; }
+.panel p:last-child { margin-bottom: 0; }
+
+.notice { border-left: 5px solid var(--purple); }
+
+.features {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+}
+.features li {
+    margin: 0;
+    padding: 16px 18px;
+    border: 1px solid var(--purple-line);
+    border-radius: var(--radius);
+}
+.features strong { display: block; color: var(--purple-deep); margin-bottom: 4px; }
+@media (prefers-color-scheme: dark) { .features strong { color: var(--purple); } }
+
+.email { font-size: 20px; font-weight: 600; word-break: break-all; }
+
+details {
+    border-bottom: 1px solid var(--purple-line);
+    padding: 12px 0;
+}
+details:first-of-type { border-top: 1px solid var(--purple-line); }
+summary {
+    cursor: pointer;
+    font-weight: 600;
+    list-style-position: outside;
+}
+summary::marker { color: var(--purple); }
+details p, details ol, details ul { margin: 10px 0 4px; }
+
+footer {
+    border-top: 1px solid var(--purple-line);
+    padding: 22px 0 36px;
+    font-size: 15px;
+    color: var(--muted);
+}
+footer p { color: var(--muted); margin: 4px 0; }
+footer a { color: var(--muted); }
