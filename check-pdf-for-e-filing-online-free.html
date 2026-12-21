@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self'; connect-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; form-action 'none'; base-uri 'none'">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tool/tool.css">
+<title>Check a PDF for e-filing online, free, no upload · FilingReady</title>
+<meta name="description" content="Drop a PDF and see in seconds whether its pages have searchable text, are US Letter size and open without a password, plus its file size. Free, in your browser. Your file never leaves your device.">
+<link rel="canonical" href="https://francescolagioni.github.io/filingready/check-pdf-for-e-filing-online-free.html">
+<link rel="icon" href="icon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Check a PDF for e-filing (free browser tool)","url":"https://francescolagioni.github.io/filingready/check-pdf-for-e-filing-online-free.html","applicationCategory":"BusinessApplication","operatingSystem":"Any (runs in the browser)","browserRequirements":"A current browser with JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":"en","author":{"@type":"Person","name":"Corrado Lagioni"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is my PDF uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. The page reads the file inside your browser with a copy of the open-source pdf.js library stored on this site. No server receives it, and the page loads nothing from other sites."}},{"@type":"Question","name":"Why only four checks and ten pages?","acceptedAnswer":{"@type":"Answer","text":"The browser tool is a quick first look. FilingReady, the Mac app, checks every page against the rules of the court you pick, including bookmarks, form fields, comments, scripts, attachments, fonts and redactions."}},{"@type":"Question","name":"Does “no problems found” mean the court will accept the file?","acceptedAnswer":{"@type":"Answer","text":"No. These are four technical checks. A clerk can still reject a filing for other reasons, and court rules change, so confirm your court’s current local rules."}}]}
+</script>
+</head>
+<body class="filing tool-page">
+<a class="skip" href="#content">Skip to content</a>
+<aside class="insp" aria-label="FilingReady at a glance">
+    <a class="app" href="index.html"><img src="icon.png" alt="FilingReady app icon" width="60" height="60"><span><b>FilingReady</b><small>Court e-filing checks for Mac</small></span></a>
+    <div class="grp">
+        <p class="grp-h">At a glance</p>
+        <dl>
+            <div><dt>Download</dt><dd>Free</dd></div>
+            <div><dt>Checks</dt><dd>All free</dd></div>
+            <div><dt>FilingReady Pro</dt><dd>Bought once</dd></div>
+            <div><dt>Subscription</dt><dd>None</dd></div>
+            <div><dt>Account</dt><dd>None</dd></div>
+            <div><dt>Uploads</dt><dd>None</dd></div>
+            <div><dt>Requires</dt><dd>macOS 14 Sonoma or later</dd></div>
+            <div><dt>Runs on</dt><dd>Apple silicon</dd></div>
+        </dl>
+    </div>
+    <a class="badge" href="https://apps.apple.com/us/app/filingready-court-pdf-check/id6827493851?mt=12">
+        <picture>
+            <source srcset="mac-app-store-badge-white.svg" media="(prefers-color-scheme: dark)">
+            <img src="mac-app-store-badge-black.svg" alt="Download FilingReady on the Mac App Store" width="180" height="46">
+        </picture>
+    </a>
+    <nav class="side-nav" aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="index.html#guides">Guides</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+    </nav>
+    <p class="family">More Mac apps by the same developer: <a href="https://francescolagioni.github.io/pdfcompare/apps.html">Lagioni Apps</a></p>
+</aside>
+<div class="stream" id="content">
+<section class="band hero">
+  <div class="wrap">
+    <h1>Check a PDF for e-filing online, free, no upload</h1>
+    <p>Drop the PDF you are about to file. This page reads its first ten pages and tells you which have no searchable text, which are not US Letter, whether it needs a password, and how large it is. <strong>Your files never leave your device.</strong></p>
+  </div>
+</section>
+<main>
+  <div class="wrap">
+    <section id="ck" class="ck" data-store="https://apps.apple.com/us/app/filingready-court-pdf-check/id6827493851?mt=12" aria-label="Check a PDF for e-filing">
+      <label class="drop"><input type="file" accept="application/pdf,.pdf"><span class="drop-btn">Choose PDF</span><span class="drop-hint">or drop it here, up to 50 MB</span><span class="drop-file"></span></label>
+      <p class="ck-live sr" aria-live="polite"></p>
+      <div class="ck-result" tabindex="-1"></div>
+      <noscript><p class="ck-note">The check needs JavaScript.</p></noscript>
+    </section>
+
+    <h2>What each answer means</h2>
+    <ul>
+      <li><strong>No text on a page.</strong> The page has no text layer: it is a scan, a picture or a blank page. Search finds nothing on it, and courts that require searchable text will see it that way too.</li>
+      <li><strong>Not US Letter.</strong> The page is not 8.5 × 11 in, upright or sideways, within 2 points (under a thirtieth of an inch), nor close to it. A4 and Legal pages are named; other sizes are given in inches.</li>
+      <li><strong>Close to US Letter, typical of scans.</strong> The page is within 0.25 in of 8.5 × 11 in on both sides, as scanners and copiers often make it, for example 8.43 × 10.88 in. This is a warning, not a failure: a court that checks the exact size may still reject it.</li>
+      <li><strong>Needs a password.</strong> The file does not open without one, so the portal and the clerk cannot open it either.</li>
+      <li><strong>Encrypted.</strong> The file opens without a password but is encrypted. Some courts reject any encrypted file, for example New York’s NYSCEF.</li>
+      <li><strong>Size.</strong> Limits vary by court, and some courts also cap the whole submission, so the page shows the size and leaves the comparison to you. See <a href="pdf-too-large-to-e-file.html">PDF too large to e-file</a> if it is over.</li>
+    </ul>
+
+    <h2>Where the file goes</h2>
+    <p>Nowhere. The page opens the PDF with a copy of pdf.js, Mozilla’s open-source PDF reader, kept on this site. The check is a script running in your tab. The page has no analytics and no cookies, and its security policy lets it load files only from this site, so it has nowhere to send yours.</p>
+
+    <h2>What FilingReady does that this page does not</h2>
+    <ul>
+      <li>Every page, not only the first ten, measured against the rules of the court you pick, size limit included.</li>
+      <li>Bookmarks, form fields, comments, JavaScript and attachments, fonts, a PDF/A pre-check, blank and rotated pages, and redactions that only cover text.</li>
+      <li>Pages that cannot be searched, off-size pages and black boxes that only cover text, marked on the page.</li>
+      <li>With FilingReady Pro, Make Filing Ready saves a repaired copy: OCR on scanned pages, and pages scaled to US Letter when you turn that on. The file you opened is never changed.</li>
+    </ul>
+
+    <h2>Questions</h2>
+    <details>
+      <summary>Is my PDF uploaded?</summary>
+      <p>No. The page reads the file inside your browser with a copy of the open-source pdf.js library stored on this site. No server receives it, and the page loads nothing from other sites.</p>
+    </details>
+    <details>
+      <summary>Why only four checks and ten pages?</summary>
+      <p>The browser tool is a quick first look. FilingReady, the Mac app, checks every page against the rules of the court you pick, including bookmarks, form fields, comments, scripts, attachments, fonts and redactions.</p>
+    </details>
+    <details>
+      <summary>Does “no problems found” mean the court will accept the file?</summary>
+      <p>No. These are four technical checks. A clerk can still reject a filing for other reasons, and court rules change, so confirm your court’s current local rules.</p>
+    </details>
+
+    <div class="panel store">
+      <p>FilingReady is free on the Mac App Store, for Macs with Apple silicon and macOS 14 Sonoma or later. Every check is free. FilingReady Pro, bought once in the app with no subscription, adds Make Filing Ready and the other fixes.</p>
+      <p><a class="button" href="https://apps.apple.com/us/app/filingready-court-pdf-check/id6827493851?mt=12">Get FilingReady on the Mac App Store</a></p>
+    </div>
+
+    <h2>More guides</h2>
+    <ul>
+      <li><a href="check-pdf-before-e-filing.html">How to check a PDF before you e-file it</a></li>
+      <li><a href="make-scanned-pdf-searchable-for-court.html">How to make a scanned PDF text-searchable for court</a></li>
+      <li><a href="pdf-too-large-to-e-file.html">PDF too large to e-file: getting under the size limit</a></li>
+      <li><a href="flatten-pdf-for-e-filing.html">How to flatten a PDF for e-filing</a></li>
+    </ul>
+    <p class="muted small">pdf.js is © Mozilla and contributors, under the <a href="tool/pdfjs/LICENSE">Apache License 2.0</a>.</p>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>FilingReady for macOS &copy; 2026 Corrado Lagioni. Contact: Lagioni Apps Support, <a href="mailto:batesstamp.support@gmail.com">batesstamp.support@gmail.com</a></p>
+    <p>FilingReady is not affiliated with, endorsed by, or approved by any court.</p>
+    <p>Adobe and Acrobat are trademarks of Adobe. Mac, macOS and Preview are trademarks of Apple Inc. Other names belong to their respective owners.</p>
+    <p>Other PDF apps for the Mac by the same developer: <a href="https://francescolagioni.github.io/pdfcompare/apps.html">Lagioni Apps</a></p>
+  </div>
+</footer>
+<script type="module" src="tool/check-tool.js"></script>
+</div>
+</body>
+</html>

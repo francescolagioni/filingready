@@ -1,0 +1,41 @@
+/* Free browser check: one drop box, then problems first in large type, what is fine in one line. Uses the site's variables. */
+.ck { margin: 8px 0 44px; max-width: 46em; }
+.drop { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 22px 22px;
+        background: var(--win); border: 1.5px dashed var(--line); border-radius: 12px; cursor: pointer; }
+.drop:hover, .drop.over { border-color: var(--link); }
+.drop.over { background: color-mix(in srgb, var(--link) 8%, var(--win)); }
+.drop:focus-within { outline: 3px solid var(--link); outline-offset: 2px; }
+.drop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.drop-btn { background: var(--sel); color: #fff; font-weight: 600; font-size: 15px; padding: 9px 16px; border-radius: 8px; }
+.drop-hint { font-size: 15px; color: var(--muted); }
+.drop-file { flex-basis: 100%; font-size: 14px; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; }
+.drop-file:empty { display: none; }
+.drop.bad { border-color: #B3261E; }
+.ck-result:empty { display: none; }
+.ck-result { margin-top: 26px; outline: none; }
+.ck-file { font: 14px/1.4 var(--mono); color: var(--muted); margin: 0 0 18px; max-width: none; overflow-wrap: anywhere; }
+.ck-name { color: var(--ink); font-weight: 600; }
+.ck-k { font: 600 12px/1 var(--sans); text-transform: uppercase; letter-spacing: .08em; color: #B3261E; margin: 0 0 10px; }
+.ck-k-ok { color: #1E7B3A; font-size: 13px; }
+.ck-k-warn { color: #8A5A00; }
+.ck-warn { border-left-color: #C98A00; }
+.ck-warn .ck-bad-h { font-size: clamp(1.2rem, 1rem + .8vw, 1.5rem); }
+.ck-bad { border-left: 5px solid #B3261E; padding: 2px 0 2px 18px; margin: 0 0 22px; }
+.ck-bad-h { font-size: clamp(1.45rem, 1.1rem + 1.2vw, 2rem); line-height: 1.15; letter-spacing: -.02em; font-weight: 720; color: var(--ink);
+            margin: 0 0 8px; max-width: none; overflow-wrap: anywhere; }
+.ck-bad-p { font-size: 16px; color: var(--text); margin: 0; }
+.ck-fine { font-size: 16px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; margin: 26px 0 10px; max-width: none; }
+.ck-fine strong { color: #1E7B3A; }
+.ck-size { font-size: 16px; margin: 0 0 10px; max-width: none; }
+.ck-note { font-size: 15px; color: var(--muted); margin: 0 0 10px; }
+.ck-refuse { font-size: 20px; line-height: 1.4; font-weight: 600; color: var(--ink); border-left: 5px solid #B3261E; padding-left: 18px; max-width: none; }
+.ck-end { margin: 22px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-weight: 600; max-width: none; }
+.small { font-size: 14px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (prefers-color-scheme: dark) {
+  .ck-k, .drop.bad { color: #FF8A80; border-color: #FF8A80; }
+  .ck-bad, .ck-refuse { border-left-color: #FF8A80; }
+  .ck-k-ok, .ck-fine strong { color: #7EE2A0; }
+  .ck-k-warn { color: #F2C14E; }
+  .ck-warn { border-left-color: #F2C14E; }
+}
