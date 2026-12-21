@@ -180,3 +180,20 @@ footer {
 }
 footer p { color: var(--muted); margin: 4px 0; }
 footer a { color: var(--muted); }
+
+/* Guides: the store link, drawn like the header band. */
+.store .button {
+    display: inline-block;
+    background: var(--purple);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 10px;
+}
+.store .button:hover { background: var(--purple-deep); color: #fff; }
+@media (prefers-color-scheme: dark) {
+    .store .button { background: #3b2463; }
+    .store .button:hover { background: #4b2a7b; }
+}
+ol { padding-left: 22px; }

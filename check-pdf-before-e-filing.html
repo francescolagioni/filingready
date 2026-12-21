@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<title>How to check a PDF before e-filing with a court, on a Mac · FilingReady</title>
+<meta name="description" content="The technical reasons an e-filing portal or clerk sends a PDF back, how to test each one yourself on a Mac, and how FilingReady checks them against your court’s rules.">
+<link rel="canonical" href="https://francescolagioni.github.io/filingready/check-pdf-before-e-filing.html">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "FilingReady: Court PDF Check",
+ "operatingSystem": "macOS 14 or later, Mac with Apple silicon",
+ "applicationCategory": "BusinessApplication",
+ "url": "https://francescolagioni.github.io/filingready/",
+ "downloadUrl": "https://apps.apple.com/us/app/filingready-court-pdf-check/id6827493851?mt=12",
+ "description": "Checks PDFs against a US court's e-filing rules on your Mac, marks each problem on the page, and with FilingReady Pro saves a filing-ready copy.",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "author": {
+  "@type": "Person",
+  "name": "Corrado Lagioni"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Is checking free?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Every check works without buying anything. FilingReady Pro adds Make Filing Ready, which saves a repaired copy, plus exhibit assembly and compliance reports."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does a green result mean the court will accept the filing?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. FilingReady checks technical requirements only. It does not read what the document says, its margins or line spacing, or deadlines, and court rules change. Confirm your court’s current local rules."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Are my files uploaded anywhere?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. FilingReady has no network access. Files are read and fixed only on your Mac, and there is no account."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>FilingReady</a>
+    <nav aria-label="Site">
+      <a href="index.html#guides" aria-current="page">Guides</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+<section class="band hero">
+  <div class="wrap">
+    <h1>How to check a PDF before you e-file it</h1>
+    <p>Many returned filings fail on the file, not the argument: a scan with no text behind it, a file over the portal’s cap, a form field still live, a password. You can test each of these before you press Submit.</p>
+  </div>
+</section>
+<main>
+  <div class="wrap">
+    <h2>Four tests you can run in Preview right now</h2>
+    <ol>
+      <li><strong>Text.</strong> Go to a scanned page, choose Edit &gt; Find &gt; Find… (Command-F) and search for a word you can read on it. No match means that page is a picture, and courts that require searchable text will see it that way too.</li>
+      <li><strong>Size.</strong> Select the file in the Finder and choose File &gt; Get Info. Compare the size with your court’s cap per document and per submission.</li>
+      <li><strong>Bookmarks.</strong> Choose View &gt; Table of Contents. An empty sidebar means the PDF has no bookmarks, which some appellate courts require.</li>
+      <li><strong>Comments.</strong> Choose View &gt; Highlights and Notes. Sticky notes and highlights left from an internal review travel with the file to the court.</li>
+    </ol>
+    <p>These tests miss things a portal can still reject: a page in A4 among Letter pages, JavaScript or attached files inside the PDF, a font that is not embedded, a black box drawn over text that can still be copied. Checking those by hand means opening each file in a full PDF editor.</p>
+    
+    <h2>The same check with FilingReady</h2>
+    <ol>
+      <li>Open FilingReady and pick your court from the Court menu in the toolbar. The list includes California Courts of Appeal, California Superior Courts, New York NYSCEF (Supreme Court), New York Appellate Division, First Department, Federal CM/ECF (generic), Texas eFileTexas, Florida E-Filing Portal and Illinois eFileIL.</li>
+      <li>Drag your PDFs, or a whole folder, into the window. You can also choose File &gt; Add Files… (Command-O).</li>
+      <li>Each file gets a traffic light in the list. Select one: its pages appear in the middle with the problems drawn on them, and the Court checks appear on the right.</li>
+      <li>Click a check to read what was Found, the Rule it was measured against with its Source, and What to do. Show Page jumps to the page it is about.</li>
+      <li>Where the size limit depends on the county or district, as with federal CM/ECF, click the size button in the toolbar and enter your court’s limit under Maximum file size.</li>
+    </ol>
+    <p>The checks cover searchable text, bookmarks, file size, page size, passwords and security, fillable form fields, comments and markups, JavaScript, actions and attachments, a PDF/A pre-check, blank and rotated pages, and redactions, hidden content and signatures. For a court that is not in the list, choose FilingReady &gt; Settings, open Profiles and use Duplicate Court… to start a custom profile.</p>
+
+    <div class="panel store">
+      <p>FilingReady is free on the Mac App Store, for Macs with Apple silicon and macOS 14 Sonoma or later. Every check is free. FilingReady Pro, bought once in the app with no subscription, adds Make Filing Ready and the other fixes.</p>
+      <p><a class="button" href="https://apps.apple.com/us/app/filingready-court-pdf-check/id6827493851?mt=12">Get FilingReady on the Mac App Store</a></p>
+    </div>
+
+    <h2>Questions</h2>
+    <h3>Is checking free?</h3>
+    <p>Yes. Every check works without buying anything. FilingReady Pro adds Make Filing Ready, which saves a repaired copy, plus exhibit assembly and compliance reports.</p>
+    <h3>Does a green result mean the court will accept the filing?</h3>
+    <p>No. FilingReady checks technical requirements only. It does not read what the document says, its margins or line spacing, or deadlines, and court rules change. Confirm your court’s current local rules.</p>
+    <h3>Are my files uploaded anywhere?</h3>
+    <p>No. FilingReady has no network access. Files are read and fixed only on your Mac, and there is no account.</p>
+
+    <div class="panel notice">
+      <p>FilingReady checks technical requirements. A clerk can still reject a filing for other reasons, and court rules change, so always confirm your court's current local rules.</p>
+    </div>
+
+    <h2>More guides</h2>
+    <ul>
+      <li><a href="make-scanned-pdf-searchable-for-court.html">How to make a scanned PDF text-searchable for court</a></li>
+      <li><a href="flatten-pdf-for-e-filing.html">How to flatten a PDF for e-filing</a></li>
+      <li><a href="add-bookmarks-to-pdf-for-court-filing.html">How to add bookmarks to a PDF for a court filing</a></li>
+      <li><a href="pdf-too-large-to-e-file.html">PDF too large to e-file: getting under the size limit</a></li>
+      <li><a href="check-pdf-redactions-before-filing.html">How to check that a redaction really hides the text</a></li>
+    </ul>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>FilingReady for macOS &copy; 2026 Corrado Lagioni. Contact: Lagioni Apps Support, <a href="mailto:batesstamp.support@gmail.com">batesstamp.support@gmail.com</a></p>
+    <p>FilingReady is not affiliated with, endorsed by, or approved by any court.</p>
+    <p>Adobe and Acrobat are trademarks of Adobe. Mac, macOS and Preview are trademarks of Apple Inc. Other names belong to their respective owners.</p>
+    <p>Other PDF apps for the Mac by the same developer: <a href="https://francescolagioni.github.io/pdfcompare/apps.html">Lagioni Apps</a></p>
+  </div>
+</footer>
+</body>
+</html>

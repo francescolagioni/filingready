@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<title>Make a scanned PDF text-searchable for court e-filing (Mac) · FilingReady</title>
+<meta name="description" content="Why a scanned exhibit fails a court’s searchable-text rule, how to test each page, and how to add an OCR text layer on a Mac without changing how the page looks.">
+<link rel="canonical" href="https://francescolagioni.github.io/filingready/make-scanned-pdf-searchable-for-court.html">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "FilingReady: Court PDF Check",
+ "operatingSystem": "macOS 14 or later, Mac with Apple silicon",
+ "applicationCategory": "BusinessApplication",
+ "url": "https://francescolagioni.github.io/filingready/",
+ "downloadUrl": "https://apps.apple.com/us/app/filingready-court-pdf-check/id6827493851?mt=12",
+ "description": "Checks PDFs against a US court's e-filing rules on your Mac, marks each problem on the page, and with FilingReady Pro saves a filing-ready copy.",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "author": {
+  "@type": "Person",
+  "name": "Corrado Lagioni"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Does OCR change how the scanned page looks?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not in FilingReady. The page image stays the same and the recognized text sits under it, invisible. You see the same page; search and copy now work."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I check without buying Pro?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. The Searchable text check and the shaded pages are free. OCR is part of Make Filing Ready, which needs FilingReady Pro."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is my document sent to an OCR service?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. OCR runs on your Mac with the system’s own text recognition. FilingReady has no network access."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>FilingReady</a>
+    <nav aria-label="Site">
+      <a href="index.html#guides" aria-current="page">Guides</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+<section class="band hero">
+  <div class="wrap">
+    <h1>How to make a scanned PDF text-searchable for court</h1>
+    <p>A scanned page is a photograph of text. To make it searchable it needs OCR, which reads the picture and lays real text behind it. Done well, the page looks exactly as before and Command-F finds the words.</p>
+  </div>
+</section>
+<main>
+  <div class="wrap">
+    <h2>Find the pages that are only pictures</h2>
+    <p>Open the PDF in Preview, go to a scanned page and search for a word you can see with Edit &gt; Find &gt; Find… (Command-F). If Preview finds nothing, the page is a picture. Do not rely on selecting text: Live Text can select words in a scan even when the file has none.</p>
+    <p>One trap: a scan that went through Bates numbering often carries the Bates number as real text. A search for that number finds it, so the page looks searchable, while the body of the page is still a picture.</p>
+    
+    <h2>Ways to add the text layer</h2>
+    <p>Many scanner apps can run OCR when they save the PDF, so the cheapest fix is often to scan again with that option on. Adobe Acrobat Pro, sold mainly as a subscription, has an OCR tool for existing PDFs. On the Mac, Live Text lets you select words in a scan on screen, but it does not save a text layer into the file, so the court’s system still receives a picture.</p>
+    
+    <h2>With FilingReady</h2>
+    <ol>
+      <li>Pick your court from the Court menu in the toolbar and drag the PDF into the window.</li>
+      <li>Look at the Searchable text check on the right. In the page preview, each page without usable text is shaded and labeled Not searchable. Choose Marked Pages above the preview to see only those.</li>
+      <li>With FilingReady Pro, click Make Filing Ready. OCR runs only on the pages that need it and puts an invisible text layer under the page image, which stays identical.</li>
+      <li>The copy is saved with “-filing-ready” added to its name. The file you opened is not changed. Switch the preview between Original and Filing-ready copy to compare.</li>
+    </ol>
+    <p>FilingReady’s OCR reads English. Handwriting and other languages are recognized poorly or not at all, and the copy lists any page it could not read.</p>
+
+    <div class="panel store">
+      <p>FilingReady is free on the Mac App Store, for Macs with Apple silicon and macOS 14 Sonoma or later. Every check is free. FilingReady Pro, bought once in the app with no subscription, adds Make Filing Ready and the other fixes.</p>
+      <p><a class="button" href="https://apps.apple.com/us/app/filingready-court-pdf-check/id6827493851?mt=12">Get FilingReady on the Mac App Store</a></p>
+    </div>
+
+    <h2>Questions</h2>
+    <h3>Does OCR change how the scanned page looks?</h3>
+    <p>Not in FilingReady. The page image stays the same and the recognized text sits under it, invisible. You see the same page; search and copy now work.</p>
+    <h3>Can I check without buying Pro?</h3>
+    <p>Yes. The Searchable text check and the shaded pages are free. OCR is part of Make Filing Ready, which needs FilingReady Pro.</p>
+    <h3>Is my document sent to an OCR service?</h3>
+    <p>No. OCR runs on your Mac with the system’s own text recognition. FilingReady has no network access.</p>
+
+    <div class="panel notice">
+      <p>FilingReady checks technical requirements. A clerk can still reject a filing for other reasons, and court rules change, so always confirm your court's current local rules.</p>
+    </div>
+
+    <h2>More guides</h2>
+    <ul>
+      <li><a href="check-pdf-before-e-filing.html">How to check a PDF before you e-file it</a></li>
+      <li><a href="flatten-pdf-for-e-filing.html">How to flatten a PDF for e-filing</a></li>
+      <li><a href="add-bookmarks-to-pdf-for-court-filing.html">How to add bookmarks to a PDF for a court filing</a></li>
+      <li><a href="pdf-too-large-to-e-file.html">PDF too large to e-file: getting under the size limit</a></li>
+      <li><a href="check-pdf-redactions-before-filing.html">How to check that a redaction really hides the text</a></li>
+    </ul>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>FilingReady for macOS &copy; 2026 Corrado Lagioni. Contact: Lagioni Apps Support, <a href="mailto:batesstamp.support@gmail.com">batesstamp.support@gmail.com</a></p>
+    <p>FilingReady is not affiliated with, endorsed by, or approved by any court.</p>
+    <p>Adobe and Acrobat are trademarks of Adobe. Mac, macOS and Preview are trademarks of Apple Inc. Other names belong to their respective owners.</p>
+    <p>Other PDF apps for the Mac by the same developer: <a href="https://francescolagioni.github.io/pdfcompare/apps.html">Lagioni Apps</a></p>
+  </div>
+</footer>
+</body>
+</html>

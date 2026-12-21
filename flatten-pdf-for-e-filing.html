@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<title>How to flatten a PDF for e-filing: form fields and comments · FilingReady</title>
+<meta name="description" content="What flattening a PDF means for a court filing, how to do it on a Mac by printing to PDF and what that loses, and how FilingReady flattens forms while keeping bookmarks.">
+<link rel="canonical" href="https://francescolagioni.github.io/filingready/flatten-pdf-for-e-filing.html">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "FilingReady: Court PDF Check",
+ "operatingSystem": "macOS 14 or later, Mac with Apple silicon",
+ "applicationCategory": "BusinessApplication",
+ "url": "https://francescolagioni.github.io/filingready/",
+ "downloadUrl": "https://apps.apple.com/us/app/filingready-court-pdf-check/id6827493851?mt=12",
+ "description": "Checks PDFs against a US court's e-filing rules on your Mac, marks each problem on the page, and with FilingReady Pro saves a filing-ready copy.",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "author": {
+  "@type": "Person",
+  "name": "Corrado Lagioni"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Will flattening keep the values I typed?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. FilingReady checks each field after flattening, and if a value would be lost it does not save the copy and tells you which value and page."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does FilingReady change my original form?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Make Filing Ready always writes a separate copy. The original stays as it was, fields included."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>FilingReady</a>
+    <nav aria-label="Site">
+      <a href="index.html#guides" aria-current="page">Guides</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+<section class="band hero">
+  <div class="wrap">
+    <h1>How to flatten a PDF for e-filing</h1>
+    <p>Flattening turns what floats on top of a PDF, typed form fields, signatures placed in Preview, stamps, into part of the page. A flattened field shows the same value in every viewer and can no longer be edited by whoever opens the file.</p>
+  </div>
+</section>
+<main>
+  <div class="wrap">
+    <h2>Why a court cares</h2>
+    <p>A filled-in court form keeps its values in live fields. Some viewers and some court systems show those fields empty, so a judge can open a form you filled in and see blanks. Sticky notes and highlights from an internal review are a different risk: they go to the court with the file unless someone removes them.</p>
+    
+    <h2>Flattening on a Mac without extra software</h2>
+    <ol>
+      <li>Open the filled-in PDF and choose File &gt; Print….</li>
+      <li>Open the PDF menu at the bottom of the dialog and choose Save as PDF.</li>
+      <li>Save under a new name and file that copy.</li>
+    </ol>
+    <p>The printed copy has the values drawn into the page. It usually loses the PDF’s bookmarks and links, so check those afterwards if your court requires them. For an XFA form, the kind many court forms use, print from Adobe Acrobat Reader instead.</p>
+    
+    <h2>With FilingReady</h2>
+    <ol>
+      <li>Pick your court in the toolbar and drag the PDF in. The Fillable form fields and Comments and markups checks show what is live and on which page.</li>
+      <li>Open Fix Options in the toolbar. Flatten form fields even when allowed is on by default; Keep comments and markups is off, so notes and highlights are removed.</li>
+      <li>With FilingReady Pro, click Make Filing Ready. Field values are drawn into the page, signatures and stamps placed in Preview are drawn into the page where they were, and valid bookmarks are kept.</li>
+    </ol>
+    <p>Three kinds of file are left unchanged, with the reason shown: XFA forms (“How to fix this form” gives the print steps), digitally signed PDFs unless you turn on Change signed PDFs (their signatures become invalid), and PDFs with redaction marks that were never applied.</p>
+
+    <div class="panel store">
+      <p>FilingReady is free on the Mac App Store, for Macs with Apple silicon and macOS 14 Sonoma or later. Every check is free. FilingReady Pro, bought once in the app with no subscription, adds Make Filing Ready and the other fixes.</p>
+      <p><a class="button" href="https://apps.apple.com/us/app/filingready-court-pdf-check/id6827493851?mt=12">Get FilingReady on the Mac App Store</a></p>
+    </div>
+
+    <h2>Questions</h2>
+    <h3>Will flattening keep the values I typed?</h3>
+    <p>Yes. FilingReady checks each field after flattening, and if a value would be lost it does not save the copy and tells you which value and page.</p>
+    <h3>Does FilingReady change my original form?</h3>
+    <p>No. Make Filing Ready always writes a separate copy. The original stays as it was, fields included.</p>
+
+    <div class="panel notice">
+      <p>FilingReady checks technical requirements. A clerk can still reject a filing for other reasons, and court rules change, so always confirm your court's current local rules.</p>
+    </div>
+
+    <h2>More guides</h2>
+    <ul>
+      <li><a href="check-pdf-before-e-filing.html">How to check a PDF before you e-file it</a></li>
+      <li><a href="make-scanned-pdf-searchable-for-court.html">How to make a scanned PDF text-searchable for court</a></li>
+      <li><a href="add-bookmarks-to-pdf-for-court-filing.html">How to add bookmarks to a PDF for a court filing</a></li>
+      <li><a href="pdf-too-large-to-e-file.html">PDF too large to e-file: getting under the size limit</a></li>
+      <li><a href="check-pdf-redactions-before-filing.html">How to check that a redaction really hides the text</a></li>
+    </ul>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>FilingReady for macOS &copy; 2026 Corrado Lagioni. Contact: Lagioni Apps Support, <a href="mailto:batesstamp.support@gmail.com">batesstamp.support@gmail.com</a></p>
+    <p>FilingReady is not affiliated with, endorsed by, or approved by any court.</p>
+    <p>Adobe and Acrobat are trademarks of Adobe. Mac, macOS and Preview are trademarks of Apple Inc. Other names belong to their respective owners.</p>
+    <p>Other PDF apps for the Mac by the same developer: <a href="https://francescolagioni.github.io/pdfcompare/apps.html">Lagioni Apps</a></p>
+  </div>
+</footer>
+</body>
+</html>

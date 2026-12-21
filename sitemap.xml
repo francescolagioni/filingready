@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://francescolagioni.github.io/filingready/</loc><lastmod>2026-10-30</lastmod></url>
-  <url><loc>https://francescolagioni.github.io/filingready/support.html</loc><lastmod>2026-10-30</lastmod></url>
-  <url><loc>https://francescolagioni.github.io/filingready/privacy.html</loc><lastmod>2026-10-30</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/filingready/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/filingready/support.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/filingready/privacy.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/filingready/check-pdf-before-e-filing.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/filingready/make-scanned-pdf-searchable-for-court.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/filingready/flatten-pdf-for-e-filing.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/filingready/add-bookmarks-to-pdf-for-court-filing.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/filingready/pdf-too-large-to-e-file.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/filingready/check-pdf-redactions-before-filing.html</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>
